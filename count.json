@@ -1,0 +1,13 @@
+{
+    "ministral-3:3b": 107,
+    "ministral-3:8b": 121,
+    "ministral-3:14b": 121,
+    "mistral-small:24b": 122,
+    "gemma4:e4b": 121,
+    "gemma4:12b": 123,
+    "gemma4:31b": 123,
+    "qwen2.5:3b": 68,
+    "qwen2.5:7b": 110,
+    "qwen2.5:14b": 122,
+    "qwen2.5:32b": 122
+}
